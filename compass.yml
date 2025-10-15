@@ -1,0 +1,13 @@
+name: electronwall
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/b69347de-d490-4d7b-b3df-20eb73dee13a
+description: A tiny firewall for LND for channels and payments
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
